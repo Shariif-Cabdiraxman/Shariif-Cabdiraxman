@@ -65,7 +65,7 @@ I enjoy turning real-world needs into software people can understand and use. My
 
 <div align="center">
   <a href="https://github.com/Shariif-Cabdiraxman">
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=Shariif-Cabdiraxman&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true" alt="GitHub activity summary for Shariif Cabdiraxman">
+    <img height="175" src="https://github-readme-stats.vercel.app/api?username=Shariif-Cabdiraxman&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub activity summary for Shariif Cabdiraxman">
   </a>
   <a href="https://github.com/Shariif-Cabdiraxman">
     <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shariif-Cabdiraxman&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Languages used across Shariif Cabdiraxman's public repositories">
